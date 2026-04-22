@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+
+# Environment variables (secrets)
+.env
+.env.*
+
+# IDE
+.idea/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ChromaDB local data
+chroma_db/
+*.chroma
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
